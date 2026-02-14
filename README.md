@@ -2,6 +2,29 @@
 
 A fast and local neural text-to-speech engine that embeds [espeak-ng][] for phonemization.
 
+## 🔧 Fulton Engineering Services Fork
+
+**This is a fork with macOS compatibility fixes.**
+
+### What's Fixed
+
+- **macOS espeak-ng path issue**: Fixed hardcoded build path that prevented phonemization on macOS
+  - See: `docs/plans/2026-02-14-piper-tts-espeak-macos-fix.md` in [Fulton Engineering Services AI repo](https://github.com/Fulton-Engineering-Services/ai)
+
+### Installation
+
+```bash
+pip install git+https://github.com/Fulton-Engineering-Services/piper1-gpl.git@fix/macos-espeak-path
+```
+
+### Status
+
+This fork contains minimal changes for internal use. We plan to submit these fixes upstream to [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl).
+
+---
+
+## Original Installation
+
 Install with:
 
 ``` sh

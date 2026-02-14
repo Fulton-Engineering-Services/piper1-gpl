@@ -16,7 +16,8 @@ class EspeakPhonemizer:
         """Initialize phonemizer."""
         from . import espeakbridge  # avoid circular import
 
-        espeakbridge.initialize(str(espeak_data_dir))
+        # espeak_Initialize() appends /espeak-ng-data internally, so pass parent
+        espeakbridge.initialize(str(Path(espeak_data_dir).parent))
 
     def phonemize(self, voice: str, text: str) -> list[list[str]]:
         """Text to phonemes grouped by sentence."""
